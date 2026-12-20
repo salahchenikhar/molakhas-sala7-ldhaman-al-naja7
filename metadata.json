@@ -1,0 +1,6 @@
+{
+  "name": "ML Exam Lab",
+  "description": "Visual-first interactive Machine Learning exam prep with live simulations, quizzes, progress tracking, and bilingual English/Arabic AI explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
